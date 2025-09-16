@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Websites & Funnels - The Overcome Media</title>
+  <meta name="description" content="Websites & Funnels for local service businesses: one-page funnels for quick conversions, multi-page sites for credibility, and custom Framer builds for modern, conversion-driven presence.">
+  <meta name="theme-color" content="#0B0F17">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(20px);} to { opacity: 1; transform: translateY(0);} }
+    .animate-fade-in { animation: fadeIn 0.6s ease-out forwards; }
+    .gradient-text { background: linear-gradient(135deg, #ffffff, #60a5fa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+  </style>
+</head>
+<body class="bg-[#0A0D14] text-white antialiased selection:bg-blue-500 selection:text-white" style="font-family: Inter, ui-sans-serif, system-ui; scroll-behavior: smooth;">
+  <div id="progressBar" class="fixed top-0 left-0 w-0 h-1 bg-gradient-to-r from-blue-500 to-emerald-500 z-[60] transition-all duration-300"></div>
+
+  <header class="fixed top-0 inset-x-0 z-50">
+    <div class="mx-auto max-w-7xl">
+      <div class="mx-3 mt-3 rounded-2xl border border-white/10 bg-[#0A0D14]/80 backdrop-blur-md">
+        <div class="flex items-center justify-between px-4 py-3 md:px-6">
+          <a href="index.html" class="flex items-center">
+            <img src="logo.png" alt="The Overcome Media" class="h-5 w-auto object-contain">
+          </a>
+          <nav class="hidden md:flex items-center gap-6 text-[14px] text-white/70">
+            <a href="index.html#home" class="hover:text-white transition-colors">Home</a>
+            <a href="video-advertising.html" class="hover:text-white transition-colors">Video Advertising</a>
+            <a href="websites.html" class="text-white transition-colors">Website</a>
+            <a href="seo.html" class="hover:text-white transition-colors">SEO</a>
+            <a href="advertising.html" class="hover:text-white transition-colors">Advertising</a>
+            <a href="branding.html" class="hover:text-white transition-colors">Branding</a>
+            <a href="about.html" class="hover:text-white transition-colors">About</a>
+            <a href="contact.html" class="hover:text-white transition-colors">Contact</a>
+          </nav>
+          <div class="flex items-center gap-2">
+            <button id="openBooking" class="inline-flex items-center gap-2 rounded-full bg-blue-500/90 hover:bg-blue-500 px-4 py-2 text-[13px] font-medium text-white transition-colors focus:outline-none focus:ring-2 focus:ring-blue-400/50">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-[16px] w-[16px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 2v4M16 2v4M3 10h18M7 14h.01M11 14h.01M15 14h.01M7 18h.01M11 18h.01M15 18h.01M19 4h-14a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"></path></svg>
+              Book a Call
+            </button>
+            <button id="mobileMenuToggle" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-lg bg-white/5 ring-1 ring-white/10 hover:bg-white/10 transition-colors">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12h18M3 6h18M3 18h18"></path></svg>
+            </button>
+          </div>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden border-t border-white/10 bg-[#0A0D14]/95 backdrop-blur-md">
+          <nav class="px-4 py-4 space-y-3">
+            <a href="index.html#home" class="block text-[14px] text-white/70 hover:text-white transition-colors py-2">Home</a>
+            <a href="video-advertising.html" class="block text-[14px] text-white/70 hover:text-white transition-colors py-2">Video Advertising</a>
+            <a href="websites.html" class="block text-[14px] text-white transition-colors py-2">Website</a>
+            <a href="seo.html" class="block text-[14px] text-white/70 hover:text-white transition-colors py-2">SEO</a>
+            <a href="advertising.html" class="block text-[14px] text-white/70 hover:text-white transition-colors py-2">Advertising</a>
+            <a href="branding.html" class="block text-[14px] text-white/70 hover:text-white transition-colors py-2">Branding</a>
+            <a href="about.html" class="block text-[14px] text-white/70 hover:text-white transition-colors py-2">About</a>
+            <a href="contact.html" class="block text-[14px] text-white/70 hover:text-white transition-colors py-2">Contact</a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative min-h-[60vh] pt-28 md:pt-36 overflow-hidden">
+    <div class="absolute inset-0 -z-10">
+      <img src="bg.jpg" alt="Background" class="h-full w-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-b from-[#0A0D14]/40 via-[#0A0D14]/60 to-[#0A0D14]"></div>
+    </div>
+    <div class="mx-auto max-w-7xl px-5">
+      <div class="max-w-4xl">
+        <div class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1 text-[12px] text-white/80">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-[14px] w-[14px] text-emerald-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="M2 8h20"></path></svg>
+          Websites & Funnels
+        </div>
+        <h1 class="mt-5 text-4xl md:text-6xl font-semibold tracking-tight leading-[1.05]">Websites that turn browsers into buyers</h1>
+        <p class="mt-4 max-w-2xl text-[15px] md:text-[16px] text-white/70">One-page funnels designed to capture and convert leads quickly. Multi-page websites to establish credibility and authority. Custom Framer builds and redesigns for a modern, conversion-driven online presence.</p>
+        <div class="mt-6 flex flex-col sm:flex-row items-center gap-3">
+          <button id="openBooking2" class="inline-flex items-center gap-2 rounded-full bg-blue-500/90 hover:bg-blue-500 px-5 py-3 text-[14px] font-medium text-white transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-blue-400/50 hover:scale-105 hover:shadow-lg hover:shadow-blue-500/25">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 7l-7 5 7 5V7z"></path><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg>
+            Book a Strategy Call
+          </button>
+          <a href="#story" class="inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-3 text-[14px] font-medium text-white/90 hover:bg-white/5 hover:border-white/25 transition-colors">Our approach</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visual stories: mockups + copy -->
+  <section class="relative py-16 md:py-24">
+    <div class="mx-auto max-w-7xl px-5">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <h2 class="text-2xl md:text-4xl font-semibold tracking-tight">How we fix the most common website problems</h2>
+        <p class="mt-3 text-white/70 text-[15px]">Clarity-first hero, proof where it matters, and frictionless booking — built to convert.</p>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
+        <!-- Story 1 -->
+        <div class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+          <div class="aspect-[16/10] bg-gradient-to-br from-blue-500/20 to-emerald-500/20 flex items-center justify-center">
+            <div class="text-center">
+              <div class="w-24 h-16 mx-auto mb-4 rounded-lg bg-white/10"></div>
+              <p class="text-[14px] text-white/80">Hero section with offer + CTA</p>
+              <p class="text-[12px] text-white/60">Above-the-fold clarity and one-click booking</p>
+            </div>
+          </div>
+        </div>
+        <div class="space-y-4">
+          <h3 class="text-xl font-semibold tracking-tight">Hook fast with a clean hero</h3>
+          <p class="text-[14px] text-white/70">We lead with a crystal-clear value prop, real photo, and a single primary action. No sliders. No fluff. Just “here’s why people hire you” and a button that works.</p>
+          <div class="flex items-center gap-3">
+            <div class="flex h-8 w-8 items-center justify-center rounded-full bg-emerald-400/20 text-emerald-300">✓</div>
+            <p class="text-[13px] text-white/80">Primary CTA stays visible as visitors scroll</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="flex h-8 w-8 items-center justify-center rounded-full bg-emerald-400/20 text-emerald-300">✓</div>
+            <p class="text-[13px] text-white/80">Offer and phone number above the fold</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
+        <!-- Story 2 -->
+        <div class="order-2 lg:order-1 space-y-4">
+          <h3 class="text-xl font-semibold tracking-tight">Let proof do the selling</h3>
+          <p class="text-[14px] text-white/70">Before/after galleries, certifications, and video testimonials replace generic claims. We surface proof right where doubts popup.</p>
+          <div class="flex items-center gap-3">
+            <div class="flex h-8 w-8 items-center justify-center rounded-full bg-emerald-400/20 text-emerald-300">✓</div>
+            <p class="text-[13px] text-white/80">Grid of 6–9 proof items above the fold on mobile</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="flex h-8 w-8 items-center justify-center rounded-full bg-emerald-400/20 text-emerald-300">✓</div>
+            <p class="text-[13px] text-white/80">Short captions that explain impact, not features</p>
+          </div>
+        </div>
+        <div class="order-1 lg:order-2 rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+          <div class="aspect-[16/10] bg-gradient-to-br from-purple-500/20 to-blue-500/20 flex items-center justify-center">
+            <div class="text-center">
+              <div class="grid grid-cols-3 gap-2 w-56 mx-auto">
+                <div class="h-14 rounded-md bg-white/10"></div>
+                <div class="h-14 rounded-md bg-white/10"></div>
+                <div class="h-14 rounded-md bg-white/10"></div>
+                <div class="h-14 rounded-md bg-white/10"></div>
+                <div class="h-14 rounded-md bg-white/10"></div>
+                <div class="h-14 rounded-md bg-white/10"></div>
+              </div>
+              <p class="mt-4 text-[14px] text-white/80">Proof grid with reviews and certifications</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
+        <!-- Story 3 -->
+        <div class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+          <div class="aspect-[16/10] bg-gradient-to-br from-emerald-500/20 to-blue-500/20 flex items-center justify-center">
+            <div class="text-center">
+              <div class="w-56 h-10 mx-auto mb-3 rounded-md bg-white/10"></div>
+              <div class="w-56 h-10 mx-auto mb-3 rounded-md bg-white/10"></div>
+              <div class="w-40 h-10 mx-auto rounded-md bg-white/10"></div>
+              <p class="mt-4 text-[14px] text-white/80">Simple booking form with 3–5 inputs</p>
+            </div>
+          </div>
+        </div>
+        <div class="space-y-4">
+          <h3 class="text-xl font-semibold tracking-tight">Frictionless contact and booking</h3>
+          <p class="text-[14px] text-white/70">We avoid long forms. Name, phone, service, city — done. Optional calendar embed for instant booking, plus call links for click-to-call.</p>
+          <div class="flex items-center gap-3">
+            <div class="flex h-8 w-8 items-center justify-center rounded-full bg-emerald-400/20 text-emerald-300">✓</div>
+            <p class="text-[13px] text-white/80">Missed-call text-back option to save lost leads</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="flex h-8 w-8 items-center justify-center rounded-full bg-emerald-400/20 text-emerald-300">✓</div>
+            <p class="text-[13px] text-white/80">Auto-tag leads by page/offer for reporting</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- Journey / process -->
+  <section class="relative py-16 md:py-24">
+    <div class="mx-auto max-w-7xl px-5">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <h2 class="text-2xl md:text-4xl font-semibold tracking-tight">A simple journey from audit to launch</h2>
+        <p class="mt-3 text-white/70 text-[15px]">Four weeks to a site that looks great and actually books jobs.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6 items-stretch">
+        <div class="group relative">
+          <div class="p-6 h-full rounded-2xl border border-white/10 bg-white/5 flex flex-col">
+            <div class="flex h-10 w-10 items-center justify-center rounded-full bg-blue-500/20 text-blue-300 ring-1 ring-blue-500/30 mb-4"><span class="text-sm font-semibold">1</span></div>
+            <h3 class="text-[16px] font-semibold tracking-tight mb-2">Audit & Plan</h3>
+            <p class="text-[13px] text-white/70">We review your current site, competitors, and offers. You get a quick plan.</p>
+          </div>
+        </div>
+        <div class="group relative">
+          <div class="p-6 h-full rounded-2xl border border-white/10 bg-white/5 flex flex-col">
+            <div class="flex h-10 w-10 items-center justify-center rounded-full bg-blue-500/20 text-blue-300 ring-1 ring-blue-500/30 mb-4"><span class="text-sm font-semibold">2</span></div>
+            <h3 class="text-[16px] font-semibold tracking-tight mb-2">Wireframe & Copy</h3>
+            <p class="text-[13px] text-white/70">We map sections, write clarity-first copy, and place proof where it matters.</p>
+          </div>
+        </div>
+        <div class="group relative">
+          <div class="p-6 h-full rounded-2xl border border-white/10 bg-white/5 flex flex-col">
+            <div class="flex h-10 w-10 items-center justify-center rounded-full bg-blue-500/20 text-blue-300 ring-1 ring-blue-500/30 mb-4"><span class="text-sm font-semibold">3</span></div>
+            <h3 class="text-[16px] font-semibold tracking-tight mb-2">Design & Build</h3>
+            <p class="text-[13px] text-white/70">We build in Framer with performance in mind and integrate your tools.</p>
+          </div>
+        </div>
+        <div class="group relative">
+          <div class="p-6 h-full rounded-2xl border border-white/10 bg-white/5 flex flex-col">
+            <div class="flex h-10 w-10 items-center justify-center rounded-full bg-emerald-500/20 text-emerald-300 ring-1 ring-emerald-500/30 mb-4"><span class="text-sm font-semibold">4</span></div>
+            <h3 class="text-[16px] font-semibold tracking-tight mb-2">Launch & Iterate</h3>
+            <p class="text-[13px] text-white/70">Heatmaps, call tracking, and weekly tweaks to lift conversion.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Mini case study -->
+  <section class="relative py-16 md:py-24">
+    <div class="mx-auto max-w-7xl px-5">
+      <div class="rounded-2xl border border-white/10 bg-white/5 p-6 md:p-8">
+        <div class="grid md:grid-cols-3 gap-6 items-center">
+          <div class="md:col-span-2">
+            <p class="text-[13px] text-white/60">Mini case study</p>
+            <h3 class="mt-1 text-xl font-semibold tracking-tight">Roofing site rebuild: from 2 calls/day to 7 calls/day</h3>
+            <p class="mt-3 text-[14px] text-white/80">We replaced a slow 8-page site with a focused funnel and fresh video testimonials. Added one-click booking and service area pages. Calls increased within two weeks.</p>
+          </div>
+          <div class="space-y-3">
+            <div class="rounded-xl border border-white/10 bg-[#0A0D14] p-4 text-center">
+              <p class="text-[12px] text-white/60">Bounce rate</p>
+              <p class="text-2xl font-semibold tracking-tight text-emerald-300">-31%</p>
+            </div>
+            <div class="rounded-xl border border-white/10 bg-[#0A0D14] p-4 text-center">
+              <p class="text-[12px] text-white/60">Lead-to-booked</p>
+              <p class="text-2xl font-semibold tracking-tight text-blue-300">+22%</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visual Story / Value -->
+  <section id="story" class="relative py-16 md:py-24">
+    <div class="mx-auto max-w-7xl px-5">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <h2 class="text-2xl md:text-4xl font-semibold tracking-tight">From click to call, intentionally</h2>
+        <p class="mt-3 text-white/70 text-[15px]">We design for speed-to-lead and trust: clear copy, proof up-front, and frictionless CTAs.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-emerald-500/20 text-emerald-300 ring-1 ring-emerald-500/30">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="M2 8h20"></path></svg>
+            </div>
+            <h3 class="text-[16px] font-semibold tracking-tight">One-page funnels</h3>
+          </div>
+          <p class="text-[14px] text-white/70">Focused landing pages with clear offers and booking front-and-center.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-blue-500/20 text-blue-300 ring-1 ring-blue-500/30">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 1 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            </div>
+            <h3 class="text-[16px] font-semibold tracking-tight">Credibility sites</h3>
+          </div>
+          <p class="text-[14px] text-white/70">Multi-page sites with reviews, certifications, and service area pages that rank.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-purple-500/20 text-purple-300 ring-1 ring-purple-500/30">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20l9-5-9-5-9 5 9 5z"></path><path d="M12 12l9-5-9-5-9 5 9 5z"></path></svg>
+            </div>
+            <h3 class="text-[16px] font-semibold tracking-tight">Custom Framer builds</h3>
+          </div>
+          <p class="text-[14px] text-white/70">Modern animations, CMS, and redesigns built for conversion and speed.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="relative py-16 md:py-24">
+    <div class="mx-auto max-w-7xl px-5 text-center">
+      <h2 class="text-2xl md:text-4xl font-semibold tracking-tight">Let’s turn traffic into booked jobs</h2>
+      <p class="mt-3 text-white/70 text-[15px]">We’ll outline your funnel, site map, and the first page to build.</p>
+      <div class="mt-6 flex items-center justify-center gap-3">
+        <button id="openBooking4" class="inline-flex items-center gap-2 rounded-full bg-blue-500/90 hover:bg-blue-500 px-5 py-3 text-[14px] font-medium text-white transition-colors">Book a discovery call
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 7l-7 5 7 5V7z"></path><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg>
+        </button>
+        <a href="#story" class="inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-3 text-[14px] font-medium text-white/90 hover:bg-white/5 hover:border-white/25 transition-colors">Our approach</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="relative border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-5 py-10 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="md:col-span-2">
+        <a href="index.html" class="flex items-center">
+          <img src="logo.png" alt="The Overcome Media" class="h-5 w-auto object-contain">
+        </a>
+        <p class="mt-3 text-[14px] text-white/70 max-w-md">Video-first growth partner for local service businesses. One trade per city. Transparent, accountable, and focused on outcomes.</p>
+      </div>
+      <div>
+        <h4 class="text-[13px] font-medium text-white/60">Company</h4>
+        <ul class="mt-3 space-y-2 text-[14px] text-white/80">
+          <li><a href="video-advertising.html" class="hover:text-white">Video Advertising</a></li>
+          <li><a href="websites.html" class="text-white">Website</a></li>
+          <li><a href="index.html#about" class="hover:text-white">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-[13px] font-medium text-white/60">Get in touch</h4>
+        <ul class="mt-3 space-y-2 text-[14px] text-white/80">
+          <li><a href="index.html#contact" class="hover:text-white">Contact form</a></li>
+          <li><button id="openBooking6" class="hover:text-white">Book a call</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="px-5 py-6 border-t border-white/10 text-[13px] text-white/60">
+      <div class="mx-auto max-w-7xl flex flex-col md:flex-row items-center justify-between gap-3">
+        <p>© <span id="year"></span> The Overcome Media. All rights reserved.</p>
+        <div class="flex items-center gap-4">
+          <a href="#" class="hover:text-white">Privacy</a>
+          <a href="#" class="hover:text-white">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Booking Modal (same as other pages) -->
+  <div id="bookingModal" class="fixed inset-0 z-[100] hidden" aria-hidden="true">
+    <div class="absolute inset-0 bg-black/60 backdrop-blur-sm"></div>
+    <div class="relative mx-auto my-10 w-[94%] max-w-2xl rounded-2xl border border-white/10 bg-[#0B0F17] text-white shadow-xl">
+      <div class="flex items-center justify-between px-5 py-4 border-b border-white/10">
+        <h3 id="bookingTitle" class="text-[16px] md:text-[18px] font-semibold tracking-tight">Book a Strategy Call</h3>
+        <button id="closeBooking" aria-label="Close booking modal" class="rounded-md bg-white/5 p-2 ring-1 ring-white/10 hover:bg-white/10">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 6l12 12M6 18L18 6"></path></svg>
+        </button>
+      </div>
+      <div class="p-5 grid md:grid-cols-2 gap-5">
+        <form id="bookingForm" class="space-y-3">
+          <div>
+            <label class="block text-[12px] text-white/70 mb-1" for="plan">Plan</label>
+            <select id="plan" class="w-full rounded-lg bg-[#0A0D14] border border-white/10 px-3 py-2 text-[14px] outline-none focus:ring-2 focus:ring-blue-400/40">
+              <option value="Discovery" selected>Discovery Call</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-[12px] text-white/70 mb-1" for="bname">Full name</label>
+            <input id="bname" type="text" required class="w-full rounded-lg bg-[#0A0D14] border border-white/10 px-3 py-2 text-[14px] outline-none focus:ring-2 focus:ring-blue-400/40" placeholder="Jane Contractor">
+          </div>
+          <div>
+            <label class="block text-[12px] text-white/70 mb-1" for="bemail">Email</label>
+            <input id="bemail" type="email" required class="w-full rounded-lg bg-[#0A0D14] border border-white/10 px-3 py-2 text-[14px] outline-none focus:ring-2 focus:ring-blue-400/40" placeholder="jane@example.com">
+          </div>
+          <div>
+            <label class="block text-[12px] text-white/70 mb-1" for="bphone">Phone</label>
+            <input id="bphone" type="tel" class="w-full rounded-lg bg-[#0A0D14] border border-white/10 px-3 py-2 text-[14px] outline-none focus:ring-2 focus:ring-blue-400/40" placeholder="(555) 555-1234">
+          </div>
+          <div>
+            <label class="block text-[12px] text-white/70 mb-1" for="bcity">City</label>
+            <input id="bcity" type="text" class="w-full rounded-lg bg-[#0A0D14] border border-white/10 px-3 py-2 text-[14px] outline-none focus:ring-2 focus:ring-blue-400/40" placeholder="Service area">
+          </div>
+          <div>
+            <label class="block text-[12px] text-white/70 mb-1" for="btrade">Trade</label>
+            <select id="btrade" class="w-full rounded-lg bg-[#0A0D14] border border-white/10 px-3 py-2 text-[14px] outline-none focus:ring-2 focus:ring-blue-400/40">
+              <option>Roofing</option>
+              <option>Junk Removal</option>
+              <option>Landscaping</option>
+              <option>Painting</option>
+              <option>Remodeling</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <button type="submit" class="w-full inline-flex items-center justify-center gap-2 rounded-lg bg-blue-500/90 hover:bg-blue-500 px-4 py-2.5 text-[14px] font-medium text-white transition-colors">
+            Continue
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-[16px] w-[16px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+          </button>
+        </form>
+        <div class="rounded-xl border border-white/10 bg-white/5 p-4">
+          <div class="flex items-center justify-between">
+            <p class="text-[13px] text-white/70">Next available</p>
+            <span class="rounded-full bg-emerald-400/15 text-emerald-300 text-[12px] px-2 py-1 ring-1 ring-emerald-400/20">This week</span>
+          </div>
+          <div class="mt-3 grid grid-cols-3 gap-2 text-center">
+            <button class="rounded-lg bg-[#0A0D14] border border-white/10 px-2 py-2 text-[13px] hover:border-white/20">Tue 10:00</button>
+            <button class="rounded-lg bg-[#0A0D14] border border-white/10 px-2 py-2 text-[13px] hover:border-white/20">Wed 13:30</button>
+            <button class="rounded-lg bg-[#0A0D14] border border-white/10 px-2 py-2 text-[13px] hover:border-white/20">Thu 09:00</button>
+            <button class="rounded-lg bg-[#0A0D14] border border-white/10 px-2 py-2 text-[13px] hover:border-white/20">Thu 15:00</button>
+            <button class="rounded-lg bg-[#0A0D14] border border-white/10 px-2 py-2 text-[13px] hover:border-white/20">Fri 11:30</button>
+            <button class="rounded-lg bg-[#0A0D14] border border-white/10 px-2 py-2 text-[13px] hover:border-white/20">Fri 14:00</button>
+          </div>
+          <p class="mt-4 text-[12px] text-white/60">After submitting, you'll receive a calendar invite and a brief questionnaire.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function updateProgressBar(){const t=window.pageYOffset||document.documentElement.scrollTop;const h=document.documentElement.scrollHeight-document.documentElement.clientHeight;const p=(t/h)*100;document.getElementById('progressBar').style.width=p+'%';}
+    window.addEventListener('scroll',updateProgressBar);
+    const mobileMenuToggle=document.getElementById('mobileMenuToggle');
+    const mobileMenu=document.getElementById('mobileMenu');
+    mobileMenuToggle.addEventListener('click',()=>{mobileMenu.classList.toggle('hidden');});
+    const observerOptions={threshold:0.1,rootMargin:'0px 0px -50px 0px'};
+    const observer=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('animate-fade-in');}});},observerOptions);
+    document.querySelectorAll('section').forEach(s=>{observer.observe(s);});
+    const modal=document.getElementById('bookingModal');
+    const openers=['openBooking','openBooking2','openBooking4','openBooking6'].map(id=>document.getElementById(id)).filter(Boolean);
+    const closeBtn=document.getElementById('closeBooking');
+    const title=document.getElementById('bookingTitle');
+    const planSelect=document.getElementById('plan');
+    function openModal(prefill){if(prefill){planSelect.value=prefill;title.textContent=prefill==='Discovery'?'Book a Strategy Call':`Start: ${prefill} Plan`;}else{title.textContent='Book a Strategy Call';}modal.classList.remove('hidden');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';}
+    function closeModal(){modal.classList.add('hidden');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';}
+    openers.forEach(btn=>{btn.addEventListener('click',()=>{openModal('Discovery');});});
+    closeBtn.addEventListener('click',closeModal);
+    modal.addEventListener('click',(e)=>{if(e.target===modal||e.target.classList.contains('backdrop-blur-sm'))closeModal();});
+    document.addEventListener('keydown',(e)=>{if(!modal.classList.contains('hidden')&&e.key==='Escape')closeModal();});
+    document.getElementById('bookingForm').addEventListener('submit',(e)=>{e.preventDefault();alert('Thanks! We\'ll confirm your time shortly.');closeModal();});
+  </script>
+</body>
+</html>
+

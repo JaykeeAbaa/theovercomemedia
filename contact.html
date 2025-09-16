@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact - The Overcome Media</title>
+  <meta name="description" content="Get in touch with The Overcome Media. Book a strategy call, send us a message, or learn more about our video-first marketing services for local service businesses.">
+  <meta name="theme-color" content="#0B0F17">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(20px);} to { opacity: 1; transform: translateY(0);} }
+    .animate-fade-in { animation: fadeIn 0.6s ease-out forwards; }
+    .gradient-text { background: linear-gradient(135deg, #ffffff, #60a5fa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+  </style>
+</head>
+<body class="bg-[#0A0D14] text-white antialiased selection:bg-blue-500 selection:text-white" style="font-family: Inter, ui-sans-serif, system-ui; scroll-behavior: smooth;">
+  <div id="progressBar" class="fixed top-0 left-0 w-0 h-1 bg-gradient-to-r from-blue-500 to-emerald-500 z-[60] transition-all duration-300"></div>
+
+  <header class="fixed top-0 inset-x-0 z-50">
+    <div class="mx-auto max-w-7xl">
+      <div class="mx-3 mt-3 rounded-2xl border border-white/10 bg-[#0A0D14]/80 backdrop-blur-md">
+        <div class="flex items-center justify-between px-4 py-3 md:px-6">
+          <a href="index.html" class="flex items-center">
+            <img src="logo.png" alt="The Overcome Media" class="h-5 w-auto object-contain">
+          </a>
+          <nav class="hidden md:flex items-center gap-6 text-[14px] text-white/70">
+            <a href="index.html#home" class="hover:text-white transition-colors">Home</a>
+            <a href="video-advertising.html" class="hover:text-white transition-colors">Video Advertising</a>
+            <a href="websites.html" class="hover:text-white transition-colors">Website</a>
+            <a href="seo.html" class="hover:text-white transition-colors">SEO</a>
+            <a href="advertising.html" class="hover:text-white transition-colors">Advertising</a>
+            <a href="branding.html" class="hover:text-white transition-colors">Branding</a>
+            <a href="about.html" class="hover:text-white transition-colors">About</a>
+            <a href="contact.html" class="text-white transition-colors">Contact</a>
+          </nav>
+          <div class="flex items-center gap-2">
+            <button id="openBooking" class="inline-flex items-center gap-2 rounded-full bg-blue-500/90 hover:bg-blue-500 px-4 py-2 text-[13px] font-medium text-white transition-colors focus:outline-none focus:ring-2 focus:ring-blue-400/50">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-[16px] w-[16px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 2v4M16 2v4M3 10h18M7 14h.01M11 14h.01M15 14h.01M7 18h.01M11 18h.01M15 18h.01M19 4h-14a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"></path></svg>
+              Book a Call
+            </button>
+            <button id="mobileMenuToggle" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-lg bg-white/5 ring-1 ring-white/10 hover:bg-white/10 transition-colors">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12h18M3 6h18M3 18h18"></path></svg>
+            </button>
+          </div>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden border-t border-white/10 bg-[#0A0D14]/95 backdrop-blur-md">
+          <nav class="px-4 py-4 space-y-3">
+            <a href="index.html#home" class="block text-[14px] text-white/70 hover:text-white transition-colors py-2">Home</a>
+            <a href="video-advertising.html" class="block text-[14px] text-white/70 hover:text-white transition-colors py-2">Video Advertising</a>
+            <a href="websites.html" class="block text-[14px] text-white/70 hover:text-white transition-colors py-2">Website</a>
+            <a href="seo.html" class="block text-[14px] text-white/70 hover:text-white transition-colors py-2">SEO</a>
+            <a href="advertising.html" class="block text-[14px] text-white/70 hover:text-white transition-colors py-2">Advertising</a>
+            <a href="branding.html" class="block text-[14px] text-white/70 hover:text-white transition-colors py-2">Branding</a>
+            <a href="about.html" class="block text-[14px] text-white/70 hover:text-white transition-colors py-2">About</a>
+            <a href="contact.html" class="block text-[14px] text-white transition-colors py-2">Contact</a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative min-h-[60vh] pt-28 md:pt-36 overflow-hidden">
+    <div class="absolute inset-0 -z-10">
+      <img src="bg.jpg" alt="Background" class="h-full w-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-b from-[#0A0D14]/40 via-[#0A0D14]/60 to-[#0A0D14]"></div>
+    </div>
+    <div class="mx-auto max-w-7xl px-5">
+      <div class="max-w-4xl">
+        <div class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1 text-[12px] text-white/80">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-[14px] w-[14px] text-blue-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="M7 10l5-6 5 6"></path><path d="M12 4v16"></path></svg>
+          Get in Touch
+        </div>
+        <h1 class="mt-5 text-4xl md:text-6xl font-semibold tracking-tight leading-[1.05]">Ready to <span class="gradient-text">dominate your market</span>?</h1>
+        <p class="mt-4 max-w-2xl text-[15px] md:text-[16px] text-white/70">Let's discuss your goals and see if we're the right fit for your business. Book a strategy call or send us a message — we reply within one business day.</p>
+        <div class="mt-6 flex flex-col sm:flex-row items-center gap-3">
+          <button id="openBooking2" class="inline-flex items-center gap-2 rounded-full bg-blue-500/90 hover:bg-blue-500 px-5 py-3 text-[14px] font-medium text-white transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-blue-400/50 hover:scale-105 hover:shadow-lg hover:shadow-blue-500/25">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 7l-7 5 7 5V7z"></path><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg>
+            Book a Strategy Call
+          </button>
+          <a href="#contact-form" class="inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-3 text-[14px] font-medium text-white/90 hover:bg-white/5 hover:border-white/25 transition-colors">Send a message</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Methods -->
+  <section class="relative py-16 md:py-24">
+    <div class="mx-auto max-w-7xl px-5">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <h2 class="text-2xl md:text-4xl font-semibold tracking-tight">Choose how you'd like to connect</h2>
+        <p class="mt-3 text-white/70 text-[15px]">Multiple ways to get in touch and start the conversation</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6 text-center">
+          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-blue-500/20 text-blue-300 ring-1 ring-blue-500/30 mx-auto mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 2v4M16 2v4M3 10h18M7 14h.01M11 14h.01M15 14h.01M7 18h.01M11 18h.01M15 18h.01M19 4h-14a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"></path></svg>
+          </div>
+          <h3 class="text-[16px] font-semibold tracking-tight mb-2">Book a Call</h3>
+          <p class="text-[14px] text-white/70 mb-4">Schedule a 30-minute strategy call to discuss your goals and see if we're a good fit.</p>
+          <button id="openBooking3" class="inline-flex items-center gap-2 rounded-full bg-blue-500/90 hover:bg-blue-500 px-4 py-2 text-[13px] font-medium text-white transition-colors">
+            Schedule Now
+          </button>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6 text-center">
+          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-emerald-500/20 text-emerald-300 ring-1 ring-emerald-500/30 mx-auto mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          </div>
+          <h3 class="text-[16px] font-semibold tracking-tight mb-2">Send a Message</h3>
+          <p class="text-[14px] text-white/70 mb-4">Fill out our contact form and we'll get back to you within one business day.</p>
+          <a href="#contact-form" class="inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-[13px] font-medium text-white/90 hover:bg-white/5 hover:border-white/25 transition-colors">
+            Contact Form
+          </a>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6 text-center">
+          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-purple-500/20 text-purple-300 ring-1 ring-purple-500/30 mx-auto mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          </div>
+          <h3 class="text-[16px] font-semibold tracking-tight mb-2">Call Us</h3>
+          <p class="text-[14px] text-white/70 mb-4">Prefer to talk? Give us a call during business hours for immediate assistance.</p>
+          <a href="tel:+1234567890" class="inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-[13px] font-medium text-white/90 hover:bg-white/5 hover:border-white/25 transition-colors">
+            (123) 456-7890
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contact-form" class="relative py-16 md:py-24">
+    <div class="mx-auto max-w-7xl px-5">
+      <div class="grid md:grid-cols-2 gap-8">
+        <div>
+          <h2 class="text-2xl md:text-4xl font-semibold tracking-tight">Send us a message</h2>
+          <p class="mt-3 text-white/70 text-[15px]">Share your goals and city. We'll map the quickest path to booked jobs and confirm exclusivity availability.</p>
+          <div class="mt-6 rounded-2xl border border-white/10 bg-white/5 p-5">
+            <div class="flex items-start gap-3 text-[14px] text-white/80">
+              <div class="mt-0.5 flex h-8 w-8 items-center justify-center rounded-lg bg-blue-500/10 text-blue-300 ring-1 ring-blue-500/20">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="M7 10l5-6 5 6"></path><path d="M12 4v16"></path></svg>
+              </div>
+              <div>
+                <p class="font-medium">Quick response guaranteed</p>
+                <p class="text-[13px] text-white/60 mt-1">We reply within one business day with a personalized growth audit.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="rounded-2xl border border-white/10 bg-white/5 p-6 space-y-4">
+          <div>
+            <label class="block text-[13px] text-white/70 mb-1" for="name">Full name</label>
+            <input id="name" type="text" required class="w-full rounded-lg bg-[#0B0F17] border border-white/10 px-3 py-2 text-[14px] outline-none focus:ring-2 focus:ring-blue-400/40" placeholder="Jane Contractor">
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-[13px] text-white/70 mb-1" for="email">Email</label>
+              <input id="email" type="email" required class="w-full rounded-lg bg-[#0B0F17] border border-white/10 px-3 py-2 text-[14px] outline-none focus:ring-2 focus:ring-blue-400/40" placeholder="jane@example.com">
+            </div>
+            <div>
+              <label class="block text-[13px] text-white/70 mb-1" for="phone">Phone</label>
+              <input id="phone" type="tel" class="w-full rounded-lg bg-[#0B0F17] border border-white/10 px-3 py-2 text-[14px] outline-none focus:ring-2 focus:ring-blue-400/40" placeholder="(555) 555-1234">
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-[13px] text-white/70 mb-1" for="trade">Trade</label>
+              <select id="trade" class="w-full rounded-lg bg-[#0B0F17] border border-white/10 px-3 py-2 text-[14px] outline-none focus:ring-2 focus:ring-blue-400/40">
+                <option>Roofing</option>
+                <option>Junk Removal</option>
+                <option>Landscaping</option>
+                <option>Painting</option>
+                <option>Remodeling</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-[13px] text-white/70 mb-1" for="city">City</label>
+              <input id="city" type="text" class="w-full rounded-lg bg-[#0B0F17] border border-white/10 px-3 py-2 text-[14px] outline-none focus:ring-2 focus:ring-blue-400/40" placeholder="Your city or service area">
+            </div>
+          </div>
+          <div>
+            <label class="block text-[13px] text-white/70 mb-1" for="message">Goals & Current Challenges</label>
+            <textarea id="message" rows="4" class="w-full rounded-lg bg-[#0B0F17] border border-white/10 px-3 py-2 text-[14px] outline-none focus:ring-2 focus:ring-blue-400/40" placeholder="What are you trying to achieve in the next 90 days? What's your biggest marketing challenge right now?"></textarea>
+          </div>
+          <button type="submit" class="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-blue-500/90 hover:bg-blue-500 px-4 py-3 text-[14px] font-medium text-white transition-colors">
+            Send Message
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-[16px] w-[16px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+          </button>
+          <p class="text-[12px] text-white/60 text-center">We reply within one business day.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="relative py-16 md:py-24">
+    <div class="mx-auto max-w-4xl px-5">
+      <h2 class="text-2xl md:text-4xl font-semibold tracking-tight text-center">Frequently Asked Questions</h2>
+      <div class="mt-8 divide-y divide-white/10 rounded-2xl border border-white/10 bg-white/5">
+        <!-- Item -->
+        <details class="group p-5">
+          <summary class="flex cursor-pointer list-none items-center justify-between text-[15px] font-medium text-white/90">
+            How fast can we launch?
+            <span class="ml-4 rounded-md bg-white/10 p-1 text-white/70 ring-1 ring-white/15 transition-transform group-open:rotate-45">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-[16px] w-[16px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12h14"></path></svg>
+            </span>
+          </summary>
+          <div class="mt-3 text-[14px] text-white/70">Starter launches in 7–10 days. Growth and Dominator launch in 2–4 weeks, depending on filming and approvals.</div>
+        </details>
+        <!-- Item -->
+        <details class="group p-5">
+          <summary class="flex cursor-pointer list-none items-center justify-between text-[15px] font-medium text-white/90">
+            Do you lock us into long contracts?
+            <span class="ml-4 rounded-md bg-white/10 p-1 text-white/70 ring-1 ring-white/15 transition-transform group-open:rotate-45">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-[16px] w-[16px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12h14"></path></svg>
+            </span>
+          </summary>
+          <div class="mt-3 text-[14px] text-white/70">No. All plans are month-to-month. We earn the next month by delivering results.</div>
+        </details>
+        <!-- Item -->
+        <details class="group p-5">
+          <summary class="flex cursor-pointer list-none items-center justify-between text-[15px] font-medium text-white/90">
+            Do you come on-site to film?
+            <span class="ml-4 rounded-md bg-white/10 p-1 text-white/70 ring-1 ring-white/15 transition-transform group-open:rotate-45">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-[16px] w-[16px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12h14"></path></svg>
+            </span>
+          </summary>
+          <div class="mt-3 text-[14px] text-white/70">Yes. We can film on-site in most metros or guide your team to capture footage. Editing, scripting, and post are included either way.</div>
+        </details>
+        <!-- Item -->
+        <details class="group p-5">
+          <summary class="flex cursor-pointer list-none items-center justify-between text-[15px] font-medium text-white/90">
+            What about CRM and lead follow-up?
+            <span class="ml-4 rounded-md bg-white/10 p-1 text-white/70 ring-1 ring-white/15 transition-transform group-open:rotate-45">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-[16px] w-[16px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12h14"></path></svg>
+            </span>
+          </summary>
+          <div class="mt-3 text-[14px] text-white/70">We integrate with popular CRMs and set up call tracking and speed-to-lead automations such as SMS and missed-call text-back.</div>
+        </details>
+        <!-- Item -->
+        <details class="group p-5">
+          <summary class="flex cursor-pointer list-none items-center justify-between text-[15px] font-medium text-white/90">
+            How do you ensure local exclusivity?
+            <span class="ml-4 rounded-md bg-white/10 p-1 text-white/70 ring-1 ring-white/15 transition-transform group-open:rotate-45">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-[16px] w-[16px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12h14"></path></svg>
+            </span>
+          </summary>
+          <div class="mt-3 text-[14px] text-white/70">We only work with one business per trade per city. When you sign on, we don't take on your direct competitors in your service area.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <footer class="relative border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-5 py-10 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="md:col-span-2">
+        <a href="index.html" class="flex items-center">
+          <img src="logo.png" alt="The Overcome Media" class="h-5 w-auto object-contain">
+        </a>
+        <p class="mt-3 text-[14px] text-white/70 max-w-md">Video-first growth partner for local service businesses. One trade per city. Transparent, accountable, and focused on outcomes.</p>
+      </div>
+      <div>
+        <h4 class="text-[13px] font-medium text-white/60">Company</h4>
+        <ul class="mt-3 space-y-2 text-[14px] text-white/80">
+          <li><a href="video-advertising.html" class="hover:text-white">Video Advertising</a></li>
+          <li><a href="websites.html" class="hover:text-white">Website</a></li>
+          <li><a href="seo.html" class="hover:text-white">SEO</a></li>
+          <li><a href="advertising.html" class="hover:text-white">Advertising</a></li>
+          <li><a href="branding.html" class="hover:text-white">Branding</a></li>
+          <li><a href="about.html" class="hover:text-white">About</a></li>
+          <li><a href="contact.html" class="text-white">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-[13px] font-medium text-white/60">Get in touch</h4>
+        <ul class="mt-3 space-y-2 text-[14px] text-white/80">
+          <li><a href="#contact-form" class="hover:text-white">Contact form</a></li>
+          <li><button id="openBooking6" class="hover:text-white">Book a call</button></li>
+          <li><a href="tel:+1234567890" class="hover:text-white">(123) 456-7890</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="px-5 py-6 border-t border-white/10 text-[13px] text-white/60">
+      <div class="mx-auto max-w-7xl flex flex-col md:flex-row items-center justify-between gap-3">
+        <p>© <span id="year"></span> The Overcome Media. All rights reserved.</p>
+        <div class="flex items-center gap-4">
+          <a href="#" class="hover:text-white">Privacy</a>
+          <a href="#" class="hover:text-white">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Booking Modal -->
+  <div id="bookingModal" class="fixed inset-0 z-[100] hidden" aria-hidden="true">
+    <div class="absolute inset-0 bg-black/60 backdrop-blur-sm"></div>
+    <div class="relative mx-auto my-10 w-[94%] max-w-2xl rounded-2xl border border-white/10 bg-[#0B0F17] text-white shadow-xl">
+      <div class="flex items-center justify-between px-5 py-4 border-b border-white/10">
+        <h3 id="bookingTitle" class="text-[16px] md:text-[18px] font-semibold tracking-tight">Book a Strategy Call</h3>
+        <button id="closeBooking" aria-label="Close booking modal" class="rounded-md bg-white/5 p-2 ring-1 ring-white/10 hover:bg-white/10">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 6l12 12M6 18L18 6"></path></svg>
+        </button>
+      </div>
+      <div class="p-5 grid md:grid-cols-2 gap-5">
+        <form id="bookingForm" class="space-y-3">
+          <div>
+            <label class="block text-[12px] text-white/70 mb-1" for="plan">Plan</label>
+            <select id="plan" class="w-full rounded-lg bg-[#0A0D14] border border-white/10 px-3 py-2 text-[14px] outline-none focus:ring-2 focus:ring-blue-400/40">
+              <option value="Discovery" selected>Discovery Call</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-[12px] text-white/70 mb-1" for="bname">Full name</label>
+            <input id="bname" type="text" required class="w-full rounded-lg bg-[#0A0D14] border border-white/10 px-3 py-2 text-[14px] outline-none focus:ring-2 focus:ring-blue-400/40" placeholder="Jane Contractor">
+          </div>
+          <div>
+            <label class="block text-[12px] text-white/70 mb-1" for="bemail">Email</label>
+            <input id="bemail" type="email" required class="w-full rounded-lg bg-[#0A0D14] border border-white/10 px-3 py-2 text-[14px] outline-none focus:ring-2 focus:ring-blue-400/40" placeholder="jane@example.com">
+          </div>
+          <div>
+            <label class="block text-[12px] text-white/70 mb-1" for="bphone">Phone</label>
+            <input id="bphone" type="tel" class="w-full rounded-lg bg-[#0A0D14] border border-white/10 px-3 py-2 text-[14px] outline-none focus:ring-2 focus:ring-blue-400/40" placeholder="(555) 555-1234">
+          </div>
+          <div>
+            <label class="block text-[12px] text-white/70 mb-1" for="bcity">City</label>
+            <input id="bcity" type="text" class="w-full rounded-lg bg-[#0A0D14] border border-white/10 px-3 py-2 text-[14px] outline-none focus:ring-2 focus:ring-blue-400/40" placeholder="Service area">
+          </div>
+          <div>
+            <label class="block text-[12px] text-white/70 mb-1" for="btrade">Trade</label>
+            <select id="btrade" class="w-full rounded-lg bg-[#0A0D14] border border-white/10 px-3 py-2 text-[14px] outline-none focus:ring-2 focus:ring-blue-400/40">
+              <option>Roofing</option>
+              <option>Junk Removal</option>
+              <option>Landscaping</option>
+              <option>Painting</option>
+              <option>Remodeling</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <button type="submit" class="w-full inline-flex items-center justify-center gap-2 rounded-lg bg-blue-500/90 hover:bg-blue-500 px-4 py-2.5 text-[14px] font-medium text-white transition-colors">
+            Continue
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-[16px] w-[16px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+          </button>
+        </form>
+        <div class="rounded-xl border border-white/10 bg-white/5 p-4">
+          <div class="flex items-center justify-between">
+            <p class="text-[13px] text-white/70">Next available</p>
+            <span class="rounded-full bg-emerald-400/15 text-emerald-300 text-[12px] px-2 py-1 ring-1 ring-emerald-400/20">This week</span>
+          </div>
+          <div class="mt-3 grid grid-cols-3 gap-2 text-center">
+            <button class="rounded-lg bg-[#0A0D14] border border-white/10 px-2 py-2 text-[13px] hover:border-white/20">Tue 10:00</button>
+            <button class="rounded-lg bg-[#0A0D14] border border-white/10 px-2 py-2 text-[13px] hover:border-white/20">Wed 13:30</button>
+            <button class="rounded-lg bg-[#0A0D14] border border-white/10 px-2 py-2 text-[13px] hover:border-white/20">Thu 09:00</button>
+            <button class="rounded-lg bg-[#0A0D14] border border-white/10 px-2 py-2 text-[13px] hover:border-white/20">Thu 15:00</button>
+            <button class="rounded-lg bg-[#0A0D14] border border-white/10 px-2 py-2 text-[13px] hover:border-white/20">Fri 11:30</button>
+            <button class="rounded-lg bg-[#0A0D14] border border-white/10 px-2 py-2 text-[13px] hover:border-white/20">Fri 14:00</button>
+          </div>
+          <p class="mt-4 text-[12px] text-white/60">After submitting, you'll receive a calendar invite and a brief questionnaire.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function updateProgressBar(){const t=window.pageYOffset||document.documentElement.scrollTop;const h=document.documentElement.scrollHeight-document.documentElement.clientHeight;const p=(t/h)*100;document.getElementById('progressBar').style.width=p+'%';}
+    window.addEventListener('scroll',updateProgressBar);
+    const mobileMenuToggle=document.getElementById('mobileMenuToggle');
+    const mobileMenu=document.getElementById('mobileMenu');
+    mobileMenuToggle.addEventListener('click',()=>{mobileMenu.classList.toggle('hidden');});
+    const observerOptions={threshold:0.1,rootMargin:'0px 0px -50px 0px'};
+    const observer=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('animate-fade-in');}});},observerOptions);
+    document.querySelectorAll('section').forEach(s=>{observer.observe(s);});
+    const modal=document.getElementById('bookingModal');
+    const openers=['openBooking','openBooking2','openBooking3','openBooking6'].map(id=>document.getElementById(id)).filter(Boolean);
+    const closeBtn=document.getElementById('closeBooking');
+    const title=document.getElementById('bookingTitle');
+    const planSelect=document.getElementById('plan');
+    function openModal(prefill){if(prefill){planSelect.value=prefill;title.textContent=prefill==='Discovery'?'Book a Strategy Call':`Start: ${prefill} Plan`;}else{title.textContent='Book a Strategy Call';}modal.classList.remove('hidden');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';}
+    function closeModal(){modal.classList.add('hidden');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';}
+    openers.forEach(btn=>{btn.addEventListener('click',()=>{openModal('Discovery');});});
+    closeBtn.addEventListener('click',closeModal);
+    modal.addEventListener('click',(e)=>{if(e.target===modal||e.target.classList.contains('backdrop-blur-sm'))closeModal();});
+    document.addEventListener('keydown',(e)=>{if(!modal.classList.contains('hidden')&&e.key==='Escape')closeModal();});
+    document.getElementById('bookingForm').addEventListener('submit',(e)=>{e.preventDefault();alert('Thanks! We\'ll confirm your time shortly.');closeModal();});
+  </script>
+</body>
+</html>
